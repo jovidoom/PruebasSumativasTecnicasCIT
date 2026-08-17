@@ -56,7 +56,7 @@ const examConfig = {
         subareas: [
           { name: "Compras", icon: "bi-cart-check", url: "https://forms.cloud.microsoft/r/esazXHGCBa?origin=lprLink" },
           { name: "Importaciones y Exportaciones", icon: "bi-globe2", url: "https://forms.cloud.microsoft/r/uQFXeEEQ54?origin=lprLink" },
-          { name: "Logística", icon: "bi-truck", url: "" }
+          { name: "Logística", icon: "bi-truck", url: "https://forms.cloud.microsoft/r/cPGxy0wMPS?origin=lprLink" }
         ]
       },
       undecimo: {
