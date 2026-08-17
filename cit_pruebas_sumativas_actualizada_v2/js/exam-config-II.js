@@ -64,7 +64,8 @@ const examConfig = {
         subareas: [
           { name: "Logística", icon: "bi-truck", url: "https://forms.cloud.microsoft/r/QnBabUpntK?origin=lprLink" },
           { name: "Administración de Inventarios", icon: "bi-box-seam", url: "" },
-          { name: "Operaciones de manufactura", icon: "bi-buildings", url: "https://forms.cloud.microsoft/r/NvMkMyBwHP?origin=lprLink" }
+          { name: "Operaciones de manufactura", icon: "bi-buildings", url: "https://forms.cloud.microsoft/r/NvMkMyBwHP?origin=lprLink" },
+          { name: "Emprendimiento", icon: "bi-lightbulb", url: "" }
         ]
       }
     }
