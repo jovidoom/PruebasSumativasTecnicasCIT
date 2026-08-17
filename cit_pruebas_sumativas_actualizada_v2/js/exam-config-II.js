@@ -15,7 +15,7 @@ const examConfig = {
       undecimo: {
         name: "Undécimo",
         subareas: [
-          { name: "Electrónica Analógica", icon: "bi-broadcast-pin", url: "https://forms.cloud.microsoft/r/JPqQRShHRa?origin=lprLink" },
+          { name: "Electrónica Analógica", icon: "bi-broadcast-pin", url: "https://forms.cloud.microsoft/r/fAvdzRFqaT?origin=lprLink" },
           { name: "Automatismo Industrial", icon: "bi-gear-wide-connected", url: "https://forms.cloud.microsoft/r/aKhALFCpiv?origin=lprLink" },
           { name: "Electrónica Digital", icon: "bi-motherboard", url: "https://forms.cloud.microsoft/r/12gD3W4vc5?origin=lprLink" },
           { name: "Emprendimiento", icon: "bi-lightbulb", url: "https://forms.cloud.microsoft/r/ZtkYbYhKny?origin=lprLink" }
@@ -77,7 +77,7 @@ const examConfig = {
       decimo: {
         name: "Décimo",
         subareas: [
-          { name: "Control y garantía de calidad", icon: "bi-check2-circle", url: "https://forms.cloud.microsoft/r/7sY4Ta4bW1?origin=lprLink" },
+          { name: "Control y garantía de calidad", icon: "bi-check2-circle", url: "https://forms.cloud.microsoft/r/7HmzNMtWmk?origin=lprLink" },
           { name: "Sistemas modernos de manufactura, control y calidad", icon: "bi-gear-wide-connected", url: "https://forms.cloud.microsoft/r/8N0AP0mjXq?origin=lprLink" }
         ]
       },
@@ -130,7 +130,7 @@ const examConfig = {
             name: "11-C",
             subareas: [
               { name: "Programación y prueba de la seguridad del software", icon: "bi-code-slash", url: "https://forms.cloud.microsoft/r/EfLeW87TE3?origin=lprLink" },
-              { name: "Operaciones ciberseguras", icon: "bi-shield-lock", url: "https://forms.cloud.microsoft/r/S0GiZ1FgaC?origin=lprLink" },
+              { name: "Operaciones ciberseguras", icon: "bi-shield-lock", url: "https://forms.cloud.microsoft/r/5nwRCmsuAr?origin=lprLink" },
               { name: "Emprendimiento", icon: "bi-lightbulb", url: "https://forms.cloud.microsoft/r/6hjETAaH9v?origin=lprLink" }
             ]
           }
@@ -169,7 +169,7 @@ const examConfig = {
         subareas: [
           { name: "Desarrollo de aplicaciones móviles y bases de datos", icon: "bi-phone", url: "https://forms.cloud.microsoft/r/cT3G4mkXzd?origin=lprLink" },
           { name: "Soporte y seguridad de aplicaciones móviles", icon: "bi-shield-check", url: "https://forms.cloud.microsoft/r/DTY7Zz5VeU?origin=lprLink" },
-          { name: "Emprendimiento", icon: "bi-lightbulb", url: "" }
+          { name: "Emprendimiento", icon: "bi-lightbulb", url: "https://forms.cloud.microsoft/r/Yf8HmQwGbw?origin=lprLink" }
         ]
       }
     }
@@ -193,7 +193,7 @@ const examConfig = {
           {
             name: "10-D",
             subareas: [
-              { name: "Principios y técnicas de diseño gráfico", icon: "bi-brush", url: "" },
+              { name: "Principios y técnicas de diseño gráfico", icon: "bi-brush", url: "https://forms.cloud.microsoft/r/gTzP7M4tMu?origin=lprLink" },
               { name: "Diseño gráfico digital", icon: "bi-vector-pen", url: "https://forms.cloud.microsoft/r/SK4g1f50aV?origin=lprLink" },
               { name: "Diseño de la Imagen", icon: "bi-image", url: "https://forms.cloud.microsoft/r/UmmDSjkR0p?origin=lprLink" },
               { name: "TICs", icon: "bi-pc-display", url: "https://forms.cloud.microsoft/r/3Wj3yw8Yqk" }
