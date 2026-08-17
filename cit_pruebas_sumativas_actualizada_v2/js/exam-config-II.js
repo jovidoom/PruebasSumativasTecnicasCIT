@@ -63,7 +63,7 @@ const examConfig = {
         name: "Undécimo",
         subareas: [
           { name: "Logística", icon: "bi-truck", url: "https://forms.cloud.microsoft/r/QnBabUpntK?origin=lprLink" },
-          { name: "Administración de Inventarios", icon: "bi-box-seam", url: "" },
+          { name: "Administración de Inventarios", icon: "bi-box-seam", url: "https://forms.cloud.microsoft/r/30RL58vu7f?origin=lprLink" },
           { name: "Operaciones de manufactura", icon: "bi-buildings", url: "https://forms.cloud.microsoft/r/NvMkMyBwHP?origin=lprLink" },
           { name: "Emprendimiento", icon: "bi-lightbulb", url: "" }
         ]
